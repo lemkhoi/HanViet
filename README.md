@@ -1,0 +1,2 @@
+# HanViet
+chatgptDict
